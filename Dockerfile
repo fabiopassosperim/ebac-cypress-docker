@@ -6,9 +6,4 @@ COPY cypress.config.js .
 COPY cypress ./cypress
 CMD ["npx", "cypress", "run"]
 
-docker run --rm \
---memory=1500m \
---cpus=2 \
--v "$(pwd)/logs-cypress/videos:/e2e/cypress/videos"\
--v "$(pwd)/logs-cypress/screenshots:/e2e/cypress/screenshots"\
-teste-cypress
+
